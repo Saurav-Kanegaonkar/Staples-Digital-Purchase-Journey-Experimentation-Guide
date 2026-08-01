@@ -1,0 +1,17 @@
+experiment_id,variant,segment,channel,sessions,purchases,conversion_rate,revenue_per_visitor
+1,Control,B2B,App,113,18,15.93,27.8
+1,Control,B2B,Web,107,11,10.28,19.05
+1,Control,B2C,App,173,35,20.23,16.68
+1,Control,B2C,Web,207,30,14.49,11.12
+1,Treatment,B2B,App,119,22,18.49,34.91
+1,Treatment,B2B,Web,104,20,19.23,35.52
+1,Treatment,B2C,App,184,37,20.11,15.73
+1,Treatment,B2C,Web,193,37,19.17,15.54
+3,Control,B2B,App,110,14,12.73,24.32
+3,Control,B2B,Web,95,9,9.47,17.13
+3,Control,B2C,App,180,24,13.33,9.28
+3,Control,B2C,Web,215,24,11.16,9.19
+3,Treatment,B2B,App,104,18,17.31,32.39
+3,Treatment,B2B,Web,109,14,12.84,23.97
+3,Treatment,B2C,App,189,26,13.76,12.07
+3,Treatment,B2C,Web,198,26,13.13,10.56
